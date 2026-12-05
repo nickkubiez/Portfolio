@@ -133,57 +133,15 @@
 
     /* Pill Rail & Liquid Glass Bubble */
     .pill-rail {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 2px;
-    }
-
-    .contact-rail {
+          .contact-rail {
       display: inline-flex;
       flex-direction: row;
       flex-wrap: wrap;
       align-items: center;
-      gap: 4px;
+      gap: 0px;
       width: fit-content;
       max-width: 100%;
     }
-
-    .glass-bubble {
-      position: absolute;
-      top: 0;
-      left: 0;
-      height: 36px;
-      border-radius: 9999px;
-      background: var(--pill-bg);
-      backdrop-filter: blur(14px) saturate(165%);
-      -webkit-backdrop-filter: blur(14px) saturate(165%);
-      box-shadow: var(--pill-shadow);
-      pointer-events: none;
-      opacity: 0;
-      z-index: 0;
-      transition: opacity 0.36s var(--ease-buttery);
-      will-change: transform, width, height, opacity;
-    }
-
-    .pill-item {
-      position: relative;
-      z-index: 1;
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      height: 36px;
-      padding: 0 13px;
-      margin-left: -13px;
-      border-radius: 9999px;
-      border: none;
-      background: transparent;
-      color: var(--text-primary);
-      font-family: inherit;
-      font-size: 13.5px;
-      font-weight: 500;
-      text-decoration: none;
       cursor: pointer;
       width: fit-content;
       max-width: 100%;
@@ -192,13 +150,13 @@
     }
 
     .contact-rail .pill-item {
-      margin-left: 0;
+      margin-left: 20;
       color: var(--text-secondary);
       transition: color 0.25s ease;
     }
 
     .contact-rail .pill-item:first-of-type {
-      margin-left: -13px;
+      margin-left: 20px;
     }
 
     .contact-rail .pill-item:hover {
